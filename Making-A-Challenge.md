@@ -10,7 +10,7 @@ This is a walkthrough of how to make your own challenges for the mod.
 
 ## Formatting
 
-Challenge files are written using XML. If you haven't used XML files before I would suggest reading up about it [here](http://www.w3schools.com/xml/xml_syntax.asp)
+Challenge files are written using XML. If you haven't used XML files before I would suggest reading up about it [here](http://www.w3schools.com/xml/default.asp)
 
 All challenges are to be placed within the <challengelist> and </challengelist> tags. Challenges placed outside of these will not be read.
 
