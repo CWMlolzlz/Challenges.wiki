@@ -5,7 +5,7 @@ Challenges is a mod for Cities Skylines that enables in-game challenges for the 
 # Features
 - A range of challenges for the user to pick
 - A variety of rewards for the user upon completing a challenge
-- The ability to make your own challenges and upload them to the Steam Workshop (https://github.com/CWMlolzlz/ChallengesModPacker/wiki/_new)
+- The ability to make your own challenges and upload them to the Steam Workshop (https://github.com/CWMlolzlz/ChallengesModPacker/wiki)
 
 # Downloading Challenges
 Visit the [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=477530356) and click the green 'Subscribe' button. The mod will be downloaded and will be available in the Content Manager once you start the game.
