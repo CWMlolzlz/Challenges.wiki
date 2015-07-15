@@ -1,4 +1,17 @@
-Formatting
+# Making A Challenge
+
+This is a walkthrough of how to make your own challenges for the mod.
+
+## Creating the File
+
+1. Navigate to ...\Steam\steamapps\common\Cities_Skylines\Challenges
+2. Create an empty file with the file extension '.xml'
+3. Open the file
+
+## Formatting
+
+Challenge files are written using XML. If you haven't used XML files before I would suggest reading up about it [here](http://www.w3schools.com/xml/xml_syntax.asp)
+
 All challenges are to be placed within the <challengelist> and </challengelist> tags. Challenges placed outside of these will not be read.
 
 Each challenge begins with a <challenge> tag and is closed with a </challenge> tag.
